@@ -5564,3 +5564,25 @@ losail_2026_22;RUS;Mercedes;losail;2026;22;Qatar Grand Prix;normal;1;2;57;-1;0;3
 losail_2026_22;SAI;Williams;losail;2026;22;Qatar Grand Prix;normal;16;15;56;1;1;NULL;88.539;32.24;0;1;1;0;0;0;25.1;28.5;58.8;Finished;2;57.032;28.516000
 losail_2026_22;STR;Aston Martin;losail;2026;22;Qatar Grand Prix;normal;20;21;25;-1;0;NULL;90.214;28.08;0;1;1;0;0;0;25.1;28.5;58.8;DNF_other;2;117.515;58.757500
 losail_2026_22;VER;Red Bull Racing;losail;2026;22;Qatar Grand Prix;normal;6;4;57;2;1;34.254;86.142;29.16;0;1;1;0;0;0;25.1;28.5;58.8;Finished;2;56.881;28.440500
+yas_marina_2026_23;ALB;Williams;yas_marina;2026;23;Abu Dhabi Grand Prix;normal;17;17;57;0;0;NULL;88.532;30.70;0;1;1;0;0;0;26.1;30.1;67.6;Finished;2;49.163;24.581500
+yas_marina_2026_23;ALO;Aston Martin;yas_marina;2026;23;Abu Dhabi Grand Prix;normal;19;16;57;3;1;NULL;89.172;45.36;0;1;1;0;0;0;26.1;30.1;67.6;Finished;2;43.074;21.537000
+yas_marina_2026_23;ANT;Mercedes;yas_marina;2026;23;Abu Dhabi Grand Prix;normal;2;3;58;-1;0;2.315;88.226;20.28;0;1;1;0;0;0;26.1;30.1;67.6;Finished;2;44.152;22.076000
+yas_marina_2026_23;BEA;Haas;yas_marina;2026;23;Abu Dhabi Grand Prix;normal;14;10;58;4;1;83.174;88.953;21.58;0;1;1;0;0;0;26.1;30.1;67.6;Finished;2;45.356;22.678000
+yas_marina_2026_23;BOR;Audi;yas_marina;2026;23;Abu Dhabi Grand Prix;normal;16;20;36;-4;0;NULL;89.754;22.14;0;1;1;0;0;0;26.1;30.1;67.6;DNF_other;2;44.910;22.455000
+yas_marina_2026_23;BOT;Cadillac;yas_marina;2026;23;Abu Dhabi Grand Prix;normal;21;21;23;0;0;NULL;91.568;37.27;0;1;1;0;0;0;26.1;30.1;67.6;DNF_other;0;0.000;NULL
+yas_marina_2026_23;CAM;Haas;yas_marina;2026;23;Abu Dhabi Grand Prix;normal;18;15;57;3;1;NULL;88.799;21.59;0;1;1;0;0;0;26.1;30.1;67.6;Finished;2;44.361;22.180500
+yas_marina_2026_23;COL;Alpine;yas_marina;2026;23;Abu Dhabi Grand Prix;normal;13;11;58;2;1;85.366;88.587;23.53;0;1;1;0;0;0;26.1;30.1;67.6;Finished;2;44.362;22.181000
+yas_marina_2026_23;GAS;Alpine;yas_marina;2026;23;Abu Dhabi Grand Prix;normal;11;9;58;2;1;74.443;90.027;30.83;0;1;1;0;0;0;26.1;30.1;67.6;Finished;1;27.970;27.970000
+yas_marina_2026_23;HAD;Red Bull Racing;yas_marina;2026;23;Abu Dhabi Grand Prix;normal;1;8;58;-7;0;23.772;88.109;22.19;0;1;1;0;0;0;26.1;30.1;67.6;Finished;2;44.100;22.050000
+yas_marina_2026_23;HAM;Ferrari;yas_marina;2026;23;Abu Dhabi Grand Prix;normal;6;6;58;0;0;15.802;87.508;41.91;0;1;1;0;0;0;26.1;30.1;67.6;Finished;2;43.006;21.503000
+yas_marina_2026_23;HUL;Audi;yas_marina;2026;23;Abu Dhabi Grand Prix;normal;12;12;58;0;0;86.310;88.816;39.30;0;1;1;0;0;0;26.1;30.1;67.6;Finished;2;43.277;21.638500
+yas_marina_2026_23;LAW;Racing Bulls;yas_marina;2026;23;Abu Dhabi Grand Prix;normal;10;13;58;-3;0;86.852;89.659;24.82;0;1;1;0;0;0;26.1;30.1;67.6;Finished;1;21.625;21.625000
+yas_marina_2026_23;LEC;Ferrari;yas_marina;2026;23;Abu Dhabi Grand Prix;normal;8;7;58;1;1;17.050;87.970;29.14;0;1;1;0;0;0;26.1;30.1;67.6;Finished;2;43.318;21.659000
+yas_marina_2026_23;LIN;Racing Bulls;yas_marina;2026;23;Abu Dhabi Grand Prix;normal;9;22;0;-13;0;NULL;NULL;19.33;0;1;1;0;0;0;26.1;30.1;67.6;DNF_other;0;0.000;NULL
+yas_marina_2026_23;NOR;McLaren;yas_marina;2026;23;Abu Dhabi Grand Prix;normal;7;5;58;2;1;13.790;87.949;27.06;0;1;1;0;0;0;26.1;30.1;67.6;Finished;1;21.162;21.162000
+yas_marina_2026_23;PER;Cadillac;yas_marina;2026;23;Abu Dhabi Grand Prix;normal;22;19;56;3;1;NULL;90.157;36.86;0;1;1;0;0;0;26.1;30.1;67.6;Finished;2;44.357;22.178500
+yas_marina_2026_23;PIA;McLaren;yas_marina;2026;23;Abu Dhabi Grand Prix;normal;5;2;58;3;1;1.672;88.070;25.67;0;1;1;0;0;0;26.1;30.1;67.6;Finished;1;21.265;21.265000
+yas_marina_2026_23;RUS;Mercedes;yas_marina;2026;23;Abu Dhabi Grand Prix;normal;3;4;58;-1;0;9.533;87.850;28.80;0;1;1;0;0;0;26.1;30.1;67.6;Finished;2;43.557;21.778500
+yas_marina_2026_23;SAI;Williams;yas_marina;2026;23;Abu Dhabi Grand Prix;normal;15;14;57;1;1;NULL;89.357;32.26;0;1;1;0;0;0;26.1;30.1;67.6;Finished;2;45.186;22.593000
+yas_marina_2026_23;STR;Aston Martin;yas_marina;2026;23;Abu Dhabi Grand Prix;normal;20;18;57;2;1;NULL;89.479;28.10;0;1;1;0;0;0;26.1;30.1;67.6;Finished;2;52.072;26.036000
+yas_marina_2026_23;VER;Red Bull Racing;yas_marina;2026;23;Abu Dhabi Grand Prix;normal;4;1;58;3;1;0.000;87.335;29.18;0;1;1;0;0;0;26.1;30.1;67.6;Finished;2;43.348;21.674000
